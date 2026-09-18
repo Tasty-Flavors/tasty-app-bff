@@ -1,6 +1,6 @@
-package br.com.tasty.restauranteservice.feign;
+package br.com.tasty.restauranteservice.dashboard.feign;
 
-import br.com.tasty.restauranteservice.model.response.RestauranteResponseIntegration;
+import br.com.tasty.restauranteservice.dashboard.response.RestauranteResponseIntegration;
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;

@@ -1,7 +1,7 @@
-package br.com.tasty.restauranteservice;
+package br.com.tasty.restauranteservice.dashboard;
 
-import br.com.tasty.restauranteservice.model.response.RestauranteResponseIntegration;
-import br.com.tasty.restauranteservice.service.RestauranteService;
+import br.com.tasty.restauranteservice.dashboard.response.RestauranteResponseIntegration;
+import br.com.tasty.restauranteservice.dashboard.service.RestauranteService;
 import org.springframework.stereotype.Component;
 
 @Component

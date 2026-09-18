@@ -1,6 +1,6 @@
 package br.com.tasty.v1.dashboard;
 
-import br.com.tasty.restauranteservice.RestauranteFacadeIntegration;
+import br.com.tasty.restauranteservice.dashboard.RestauranteFacadeIntegration;
 import br.com.tasty.v1.dashboard.model.response.RestauranteResponse;
 import org.springframework.stereotype.Component;
 

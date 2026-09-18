@@ -11,11 +11,10 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class EnderecoResponse {
     private String cep;
-    private String logradouro;
+    private String rua;
     private Integer numero;
     private String complemento;
     private String bairro;
     private String cidade;
     private String estado;
-    private String pais;
 }

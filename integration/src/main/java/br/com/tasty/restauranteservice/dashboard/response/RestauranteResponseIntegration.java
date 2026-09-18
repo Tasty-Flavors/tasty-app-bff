@@ -1,6 +1,5 @@
-package br.com.tasty.restauranteservice.model.response;
+package br.com.tasty.restauranteservice.dashboard.response;
 
-import br.com.tasty.endereco.EnderecoResponse;
 import lombok.Builder;
 
 @Builder
@@ -14,6 +13,6 @@ public record RestauranteResponseIntegration(
         Boolean ativo,
         String imagem,
         String descricao,
-        EnderecoResponse endereco
+        EnderecoResponseIntegration endereco
 ) {
 }

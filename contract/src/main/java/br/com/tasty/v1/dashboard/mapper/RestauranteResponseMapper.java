@@ -1,8 +1,8 @@
 package br.com.tasty.v1.dashboard.mapper;
 
 import br.com.tasty.endereco.EnderecoResponse;
-import br.com.tasty.restauranteservice.model.response.EnderecoResponseIntegration;
-import br.com.tasty.restauranteservice.model.response.RestauranteResponseIntegration;
+import br.com.tasty.restauranteservice.dashboard.response.EnderecoResponseIntegration;
+import br.com.tasty.restauranteservice.dashboard.response.RestauranteResponseIntegration;
 import br.com.tasty.v1.dashboard.model.response.RestauranteResponse;
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;
@@ -16,19 +16,19 @@ public class RestauranteResponseMapper {
                 .role(restauranteResponseIntegration.role())
                 .descricao(restauranteResponseIntegration.descricao())
                 .imagem(restauranteResponseIntegration.imagem())
+                .endereco(mapToEnderecoResponse(restauranteResponseIntegration.endereco()))
                 .build();
     }
 
     public static EnderecoResponse mapToEnderecoResponse(EnderecoResponseIntegration enderecoResponseIntegration) {
         return EnderecoResponse.builder()
                 .cep(enderecoResponseIntegration.cep())
-                .logradouro(enderecoResponseIntegration.logradouro())
+                .rua(enderecoResponseIntegration.rua())
                 .numero(enderecoResponseIntegration.numero())
                 .complemento(enderecoResponseIntegration.complemento())
                 .bairro(enderecoResponseIntegration.bairro())
                 .cidade(enderecoResponseIntegration.cidade())
                 .estado(enderecoResponseIntegration.estado())
-                .pais(enderecoResponseIntegration.pais())
                 .build();
     }
 
