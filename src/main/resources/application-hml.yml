@@ -14,7 +14,7 @@ spring:
 
 cors:
   origem:
-    - https://tasty-app-frontend.vercel.app
+    - https://tasty-app-frontend-hml.vercel.app
 openFeign:
   tasty-api-service:
     url: https://tasty-api-service.fly.dev/

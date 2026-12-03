@@ -1,0 +1,30 @@
+token:
+  password: 7b2e3f8a5d1c9f6e4a8b2c7d9e1f5a3b6c8d0e2f4a6b8c1d3e5f7a9b2c4d6e8
+  expiration: 86400000
+
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  output:
+    ansi:
+      enabled: ALWAYS
+
+cors:
+  origem:
+    - https://tasty-app-frontend.vercel.app
+openFeign:
+  tasty-api-service:
+    url: https://tasty-api-service.fly.dev/
+    name: TastyApiService
+  tasty-auth-service:
+    url: https://tasty-auth-service.fly.dev/
+    name: TastyAuthService
+  pedido-service:
+    url:
+    name: PedidoService
+  viacep-service:
+    url: https://viacep.com.br/ws
+    name: ViaCepService
