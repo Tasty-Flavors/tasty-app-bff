@@ -15,7 +15,6 @@ spring:
 cors:
   origem:
     - https://tasty-app-frontend-hml.vercel.app
-    # O frontend de produção também chama este BFF enquanto não houver um app com o perfil prd.
     - https://tasty-app-frontend.vercel.app
 openFeign:
   tasty-api-service:
